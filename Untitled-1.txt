@@ -1,1 +1,0 @@
-https://leetcode-stats-api.herokuapp.com/<YOUR_USERNAME>
